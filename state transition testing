@@ -1,0 +1,43 @@
+Write advantages of state transition testing ? 
+Advantages of state transition testing
+1. clear understanding of system behavior
+    It helps testers understand how a system behaves under different conditions and states
+2. Effectives for complex workflows
+    useful when the system has multiple states and transitions ( like login attempts ,ATM systems , etc )
+3. Improves test coverage
+   Ensures all possible states and transitions are tested , reduced the chance of missing defects
+4. Detects invalid transitions 
+Helps identify what happens when unexpected or invalid inputs occur
+5. Better handling of event driven systems
+   Ideal for systems where output depends on provious actions or events
+6. Reduces redundant test cases  
+   Organizing tests based on states avoids uncessary  repetition
+7. helps in visual representation
+   State diagrams make it easier to design and underzstand test cases
+
+Advantages and disadvantages of use case testing
+advantages
+1. user focused approach
+   based on real user actions so testing reflects actual system usage
+2. Improves requirement understanding
+   Helps testers clearly understand funct ional requirements and system behavior 
+3. Early defect identification
+   Errors in requirements or design can be found early 
+4. End to end testing
+   covers complete workflows not just small parts 
+5. Better test coverage
+   Ensures all user interactions and scenariesare tested 
+6. Easy to design test cases
+  Test cases can be directly derived from use cases diagrams and descriptions
+
+Disadvantages 
+1. Time consuming
+   creating and analyzing use cases takes time , especially for large systems
+2. May  miss edge cases 
+   Focuses on normal user behavior so rare or unexpected scenarios may be ignored 
+3. Requires clear requirements
+   If requirements are unclear or incomplete ,testimg becomes difficult
+4. Not suitable for low level testing
+   Doesnt focus on internal logic or code lkevel defects 
+5. Complex for large systems
+   Too many use cases can make testing complicated and hard to manage
